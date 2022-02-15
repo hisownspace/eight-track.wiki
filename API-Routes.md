@@ -35,7 +35,6 @@ BONUS ROUTES:
 * `GET /playlists` : get all of the playlists on the site
 * `UPDATE /playlists/<int:id>` : alter a specific playlist
 * `DELETE /playlists/<int:id>` : delete a specific playlist
-
 * `GET /playlists/<int:id>` : get a specific playlist
 * `GET /users/<int:id>/playlists` : get all the playlists created by a specific user
 
