@@ -1,8 +1,10 @@
 
 ## Login/Signup
 ***
-`GET /signup`
+- `GET /signup`
+
 `POST /signup`
+
 `GET /login`
 `POST /login`
 
