@@ -12,7 +12,6 @@
 - `GET /songs/<int:id>` : get the information about a specific song
 - `PUT /songs/<int:id>` : alter information about a song
 - `DELETE /songs/<int:id>` : remove a song from the site
-
 - `GET /songs` : get a list of all songs on the site
 
 ## Comments
