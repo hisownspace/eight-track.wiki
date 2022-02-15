@@ -1,5 +1,4 @@
-![MVP-schema-two-crud](https://user-images.githubusercontent.com/61633951/154144001-6e07c022-47d3-403f-a44d-b52b9ca2b5a2.png)
-
+![MVP-schema-two-crud](https://user-images.githubusercontent.com/61633951/154145881-c8ed12a1-7334-48a5-8061-113475802358.png)
 
 ## Users
 
