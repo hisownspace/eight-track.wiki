@@ -12,6 +12,6 @@
 
 ## Playlists
 * Create: As a logged in user I would like to be able to create variable-length playlists using any of the songs on the site
-* Read: As a user, I would like to be able to view and listen to the playlists that other users have created
+* Read: As a logged in user, I would like to be able to view and listen to the playlists that other users have created
 * Update: As the creator of a playlist, I would like to be able to edit the name and playing order of the playlist
 * Delete: As the creator of a playlist, I would like to be able to delete the playlists that I have created
